@@ -1,0 +1,6 @@
+{
+  "name": "Chronicle AI",
+  "description": "An intelligent personal knowledge system for capturing, organizing, connecting, and evolving ideas, research, and projects.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
